@@ -54,7 +54,7 @@ namespace EmployeeService.Controllers
             return Ok(x);
         }
 
-        [HttpPost]
+        [HttpDelete]
         [Route("Delete/{id}")]
         public IActionResult DeleteStudent(int id)
         {
@@ -70,7 +70,7 @@ namespace EmployeeService.Controllers
             return Ok(x);
         }
 
-        [HttpPost]
+        [HttpPut]
         [Route("Update")]
         public IActionResult Update(Employee e)
         {
